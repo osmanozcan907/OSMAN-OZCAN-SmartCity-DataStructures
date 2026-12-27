@@ -15,4 +15,9 @@ PASS Graph rebuilt after removal
 PASS New road changes shortest path
 PASS Unreachable reverse direction
 PASS Missing road removal
-ALL 17 TESTS PASSED
+PASS Named generator reproduces sample map
+PASS Save and reload preserves map
+PASS Invalid file reports line number
+PASS Library verification route
+PASS Generated maps agree with oracle and BFS distance bound
+ALL 22 TESTS PASSED
