@@ -40,6 +40,7 @@ On macOS or Linux, use the same javac options and replace the classpath separato
 6. List outgoing roads.
 7. Save the current map to a file.
 8. Load a different map.
+9. Verify a route against algs4 DijkstraSP.
 0. Exit.
 
 Try option 3 with **Central Station** and **General Hospital**. The default map yields 2.600 km across three roads for Dijkstra and 5.800 km across one road for BFS. Reverse roads are independent. Changes remain in memory unless saved.
@@ -53,9 +54,10 @@ The deterministic generator can create larger maps after compilation:
 ```powershell
 java -cp "build/classes;lib/algs4.jar" city.CityGenerator 100 2026 data/generated.txt
 java -cp "build/classes;lib/algs4.jar" city.Main data/generated.txt
+java -cp "build/classes;lib/algs4.jar" city.NamedCityGenerator data/recreated-city.txt
 ```
 
-The test runner checks valid routes, invalid inputs, updates, directed reachability and all pairs in the sample map against algs4 DijkstraSP. The benchmark writes `results/benchmark.csv`. Recorded outputs are in `results/`. The technical report is in `docs/`.
+The named generator recreates the supplied city. The test runner checks valid routes, invalid inputs, updates, directed reachability, file round trips, generated maps and all pairs in the sample map against algs4 DijkstraSP. The benchmark writes `results/benchmark.csv`. Recorded outputs are in `results/`. The technical report is in `docs/`.
 
 ## Structure
 
