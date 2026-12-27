@@ -1,0 +1,18 @@
+PASS Dataset minimum
+PASS Weighted shortest route
+PASS BFS fewest roads can be longer
+PASS All city pairs match algs4 DijkstraSP
+PASS Same start and destination
+PASS Empty location rejected
+PASS Unknown location rejected
+PASS Duplicate location rejected
+PASS Duplicate road rejected
+PASS Negative weight rejected
+PASS NaN rejected
+PASS Invalid vertex rejected
+PASS Road removed
+PASS Graph rebuilt after removal
+PASS New road changes shortest path
+PASS Unreachable reverse direction
+PASS Missing road removal
+ALL 17 TESTS PASSED

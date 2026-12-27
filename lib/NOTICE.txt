@@ -1,0 +1,7 @@
+Princeton Algorithms, 4th Edition (algs4)
+Authors: Robert Sedgewick and Kevin Wayne
+Official source: https://algs4.cs.princeton.edu/code/
+JAR downloaded from https://algs4.cs.princeton.edu/code/algs4.jar
+License: GNU General Public License version 3, as included in the JAR.
+See COPYING-algs4.txt. The JAR contains the upstream Java source files as well as classes.
+SHA-256: 034569AA0B12FC5480127F4803B50FDA34D71CAEA3DA476B1A4F2A9BB29E2176

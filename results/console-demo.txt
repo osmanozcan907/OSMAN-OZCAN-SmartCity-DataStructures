@@ -1,0 +1,28 @@
+
+1 Locations  2 Dijkstra  3 Compare  4 Add road  5 Remove road
+6 Outgoing roads  7 Save  8 Load  0 Exit
+> Start: Destination: Dijkstra: Central Station -> City Hall -> University -> General Hospital | 2.600 km | 3 road(s)
+BFS:      Central Station -> General Hospital | 5.800 km | 1 road(s)
+
+1 Locations  2 Dijkstra  3 Compare  4 Add road  5 Remove road
+6 Outgoing roads  7 Save  8 Load  0 Exit
+> Location: City Hall | 0.8 km
+North Gate | 1.0 km
+General Hospital | 5.8 km
+
+1 Locations  2 Dijkstra  3 Compare  4 Add road  5 Remove road
+6 Outgoing roads  7 Save  8 Load  0 Exit
+> From: To: Distance (km): Error: Road needs distinct endpoints and a finite positive distance
+
+1 Locations  2 Dijkstra  3 Compare  4 Add road  5 Remove road
+6 Outgoing roads  7 Save  8 Load  0 Exit
+> From: To: Road removed.
+
+1 Locations  2 Dijkstra  3 Compare  4 Add road  5 Remove road
+6 Outgoing roads  7 Save  8 Load  0 Exit
+> Start: Destination: Dijkstra: Central Station -> City Hall -> University -> General Hospital | 2.600 km | 3 road(s)
+BFS:      Central Station -> City Hall -> Library -> General Hospital | 3.000 km | 3 road(s)
+
+1 Locations  2 Dijkstra  3 Compare  4 Add road  5 Remove road
+6 Outgoing roads  7 Save  8 Load  0 Exit
+> 

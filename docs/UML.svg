@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="620" height="330" preserveAspectRatio="xMinYMin meet" viewBox="0 0 620 330" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="620" height="330"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-330)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 265,252 L 280,125 Z" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1.3; stroke-dasharray: 4, 3;"/>
+			<polygon points="280 125, 282.9371 133.5073, 275.1618 132.5889" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 370,252 L 516,95 Z" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1.3; stroke-dasharray: 4, 3;"/>
+			<polygon points="516 95, 513.348 103.6004, 507.6146 98.26868" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 199,123 L 215,75 Z" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1.3; stroke-dasharray: 4, 3;"/>
+			<polygon points="215 75, 216.1511 83.92609, 208.7235 81.45022" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 425,75 L 405,75 Z" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1.3; stroke-dasharray: 4, 3;"/>
+			<polygon points="405 75, 413.104 71.08531, 413.104 78.91469" style="stroke: rgb(0%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(0%,49%,51%); fill-rule: evenodd;"/>
+			<rect x="220" y="252" width="180" height="57" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="220" y="284" width="180" height="25" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,19%,30%); fill-rule: evenodd;"/>
+			<text x="296.376953125" y="292" style="font-family: VeraBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,584) scale(1,-1)">Main</text>
+			<path d="M 220,276 L 400,276 Z" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="227" y="263" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,526) scale(1,-1)">+ main(args)</text>
+			<rect x="10" y="112" width="189" height="72" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="10" y="159" width="189" height="25" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,19%,30%); fill-rule: evenodd;"/>
+			<text x="64.890625" y="167" style="font-family: VeraBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,334) scale(1,-1)">CityGenerator</text>
+			<path d="M 10,151 L 199,151 Z" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="17" y="138" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,276) scale(1,-1)">+ generate(n, seed)</text>
+			<text x="17" y="123" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,246) scale(1,-1)">+ write(map, path)</text>
+			<rect x="215" y="8" width="190" height="117" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="215" y="100" width="190" height="25" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,19%,30%); fill-rule: evenodd;"/>
+			<text x="287.03857421875" y="108" style="font-family: VeraBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,216) scale(1,-1)">CityMap</text>
+			<text x="222" y="85" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,170) scale(1,-1)">- names, ids, roads</text>
+			<text x="222" y="70" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,140) scale(1,-1)">- weighted, unweighted</text>
+			<path d="M 215,62 L 405,62 Z" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="222" y="49" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,98) scale(1,-1)">+ load(path)</text>
+			<text x="222" y="34" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,68) scale(1,-1)">+ addRoad(from, to, km)</text>
+			<text x="222" y="19" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,38) scale(1,-1)">+ removeRoad(from, to)</text>
+			<rect x="425" y="8" width="190" height="87" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="425" y="70" width="190" height="25" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,19%,30%); fill-rule: evenodd;"/>
+			<text x="500.39794921875" y="78" style="font-family: VeraBold; font-size: 10px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,156) scale(1,-1)">Routes</text>
+			<path d="M 425,62 L 615,62 Z" style="stroke: rgb(8%,19%,30%); stroke-linecap: butt; stroke-width: 0.6;"/>
+			<text x="432" y="49" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,98) scale(1,-1)">+ dijkstra(map, s, t)</text>
+			<text x="432" y="34" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,68) scale(1,-1)">+ bfs(map, s, t)</text>
+			<text x="432" y="19" style="font-family: Vera; font-size: 8px;fill: rgb(13%,21%,27%); stroke:none;" transform="translate(0,38) scale(1,-1)">+ format(map, route)</text>
+			<text x="12" y="310" style="font-family: VeraBold; font-size: 12px;fill: rgb(8%,19%,30%); stroke:none;" transform="translate(0,620) scale(1,-1)">Core class dependencies</text>
+		</g>
+	</g>
+</svg>
