@@ -20,6 +20,7 @@ A location is a vertex and a road is a directed edge with a positive distance in
 6. Display outgoing roads and their weights.
 7. Compare Dijkstra and BFS on the same endpoints.
 8. Save and reload edited maps.
+9. Verify a route against the algs4 DijkstraSP implementation.
 
 ## 4. System design and UML class diagram
 
@@ -29,13 +30,15 @@ The road list is the editable source of truth. Because algs4 graph classes do no
 
 ## 5. Algorithms and data structures
 
-The official algs4 library supplies EdgeWeightedDigraph, DirectedEdge, Digraph, SeparateChainingHashST, IndexMinPQ and BreadthFirstDirectedPaths. The directed BFS variant respects one-way roads. DijkstraSP is used only as a test oracle. Java collections store names, roads and returned paths.
+The official algs4 library supplies EdgeWeightedDigraph, DirectedEdge, Digraph, SeparateChainingHashST, IndexMinPQ and BreadthFirstDirectedPaths. The directed BFS variant respects one-way roads. DijkstraSP provides a reference result in the tests and menu option 9. Java collections store names, roads and returned paths.
 
 The independently written core algorithm is Routes.dijkstra. It initializes distances to infinity, inserts the source into an indexed priority queue, extracts the vertex with the smallest tentative distance and relaxes outgoing edges. A predecessor array reconstructs the route. Positive weights make it safe to stop when the destination is extracted. IndexMinPQ provides heap operations, while the search logic is implemented in this project.
 
 ## 6. Implementation details
 
-Location names map to integer vertices through SeparateChainingHashST. Road endpoint pairs are indexed in a Java HashMap. The text format declares locations with L|name and roads with R|from|to|km. Locations must be declared before roads. Duplicate names and directed roads, missing endpoints, self-loops and nonpositive or nonfinite weights are rejected. A failed load reports its line number.
+Location names map to integer vertices through SeparateChainingHashST, providing expected constant-time lookup without exposing numeric IDs to users. Road endpoint pairs are indexed in a Java HashMap for distance lookup. The text format declares locations with L|name and roads with R|from|to|km. Locations must be declared before roads. Duplicate names and directed roads, missing endpoints, self-loops and nonpositive or nonfinite weights are rejected. A failed load reports its line number.
+
+NamedCityGenerator recreates the supplied fictional city. CityGenerator creates larger seeded networks for performance evaluation. The map uses positive distances, and a two-way road requires two directed entries.
 
 Road edits update the source list and reconstruct the graph views. This favors simple, consistent edits for a small teaching application. Rebuilding after every insertion makes bulk loading and generation slower than a batch-building design. The console supports save and load, and edits are kept in memory until saved.
 
@@ -49,7 +52,7 @@ For Central Station to General Hospital, Dijkstra returns Central Station, City 
 
 ## 8. Testing methodology and results
 
-CityTests runs 17 checks. They cover the dataset minimum, weighted and unweighted routes, all 576 ordered pairs in the sample map against algs4 DijkstraSP, identical endpoints, empty and unknown names, duplicates, negative and NaN weights, invalid vertices, road removal, updates and one-way disconnection. All 17 passed. The console demonstration also exercises comparison, outgoing roads, invalid input and removal. Evidence is in results/tests.txt and results/console-demo.txt.
+CityTests runs 22 checks. They cover the dataset minimum, weighted and unweighted routes, all 576 ordered pairs in the sample map against algs4 DijkstraSP, identical endpoints, empty and unknown names, duplicates, negative and NaN weights, invalid vertices, road removal, updates and one-way disconnection. Additional checks cover the named generator, save and reload, malformed files, library verification and five generated maps. All 22 passed. The console demonstration exercises comparison and library verification. Evidence is in results/tests.txt and results/console-demo.txt. The figure below renders lines from the captured console output.
 
 ## 9. Performance evaluation
 
