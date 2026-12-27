@@ -2,6 +2,7 @@ package city;
 
 import edu.princeton.cs.algs4.DijkstraSP;
 import java.nio.file.Path;
+import java.nio.file.Files;
 
 public final class CityTests {
     private static int passed;
@@ -46,6 +47,43 @@ public final class CityTests {
         check(!Routes.dijkstra(isolated, 1, 0).reachable() && !Routes.bfs(isolated, 1, 0).reachable(),
             "Unreachable reverse direction");
         check(!isolated.removeRoad("B", "A"), "Missing road removal");
+        CityMap named = NamedCityGenerator.generate();
+        CityMap original = CityMap.load(Path.of("data/city.txt"));
+        check(named.names().equals(original.names()) && named.roads().equals(original.roads()),
+            "Named generator reproduces sample map");
+        Path temp = Files.createTempFile("smart-city-test-", ".txt");
+        try {
+            CityGenerator.write(original, temp);
+            CityMap restored = CityMap.load(temp);
+            check(restored.names().equals(original.names()) && restored.roads().equals(original.roads()),
+                "Save and reload preserves map");
+            Files.writeString(temp, "L|A\nR|A|Missing|1\n");
+            try {
+                CityMap.load(temp);
+                throw new AssertionError("Malformed map accepted");
+            } catch (IllegalArgumentException e) {
+                check(e.getMessage().contains("Line 2"), "Invalid file reports line number");
+            }
+        } finally {
+            Files.deleteIfExists(temp);
+        }
+        check(Routes.libraryDijkstra(original, a, b).km() == Routes.dijkstra(original, a, b).km(),
+            "Library verification route");
+        boolean randomMatch = true;
+        for (int seed = 0; seed < 5; seed++) {
+            CityMap generated = CityGenerator.generate(20 + seed, seed);
+            for (int s = 0; s < generated.size(); s++) {
+                DijkstraSP oracle = new DijkstraSP(generated.weighted(), s);
+                for (int t = 0; t < generated.size(); t++) {
+                    Routes.Route route = Routes.dijkstra(generated, s, t);
+                    Routes.Route hops = Routes.bfs(generated, s, t);
+                    if (!route.reachable() || !hops.reachable()
+                        || Math.abs(route.km() - oracle.distTo(t)) > 1e-9
+                        || route.km() > hops.km() + 1e-9) randomMatch = false;
+                }
+            }
+        }
+        check(randomMatch, "Generated maps agree with oracle and BFS distance bound");
         System.out.println("ALL " + passed + " TESTS PASSED");
     }
 }
